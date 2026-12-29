@@ -1,0 +1,11 @@
+Read about Oauth 2.0, Open ID Connect and PKCE
+
+Oauth is authorization protocol which apps use to authorize User using IAM ( Identity Providers like Okta, Google, MS) 
+When People started using OAuth for authenticationa also using they hacks, then devloper community created OIDC to induce OAuth to handle authencation also using addition Token 
+which tells App who this user is. 
+
+So OIDC tells who this user is.
+OAuth tell what this user can do. 
+PCKE is a way to exchange Access Code with Access Token. 
+
+In OAuth backend handles this exchange part from Code to Token using Secret . but when some applications don't have backend then they use PKCE technique. 
